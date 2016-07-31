@@ -13,7 +13,7 @@ Returns information about surfing conditions at a specific beach ID, including t
 
 <span class="label label-primary">GET</span> 
 
-## Parameters
+## About parameters
 
 | Parameter | Description | Data Type | 
 |-----------|------|------|------|------|------|------|
